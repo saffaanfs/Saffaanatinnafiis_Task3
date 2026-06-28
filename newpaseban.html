@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PASEBAN</title>
+
+  <link rel="stylesheet" href="newstyle.css">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+
+    <div class="menu active">
+      <i class="fa-solid fa-house"></i>
+    </div>
+
+    <div class="menu">
+      <i class="fa-solid fa-map"></i>
+      <span>Peta Evakuasi</span>
+    </div>
+
+    <div class="menu">
+      <i class="fa-solid fa-users"></i>
+      <span>Titik Kumpul</span>
+    </div>
+
+    <div class="menu">
+      <i class="fa-solid fa-graduation-cap"></i>
+      <span>Edukasi</span>
+    </div>
+
+    <div class="menu">
+      <i class="fa-solid fa-circle-info"></i>
+      <span>Tentang</span>
+    </div>
+
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+
+    <!-- Header -->
+    <header class="header">
+
+      <div class="hamburger">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <div class="logo">
+        <img src="safepaseban.png">
+        <div>
+          <h2>PASEBAN</h2>
+          <p>Paseban Siaga Bencana</p>
+        </div>
+      </div>
+
+      <button class="login-btn">
+        <i class="fa-regular fa-user"></i>
+        Masuk/Daftar
+      </button>
+
+    </header>
+
+    <!-- Content -->
+    <section class="content">
+
+      <!-- Tabs -->
+      <div class="tabs">
+        <button onclick="showContent('hero')">Selamat Datang</button>
+        <button onclick="showContent('fitur')">Fitur</button>
+        <button>Analisis</button>
+        <button>Panduan</button>
+        <button>Tentang</button>
+      </div>
+
+      <!-- Hero -->
+      <div class="hero">
+
+        <img src="paseban.jpg" alt="Pantai Paseban">
+
+        <div class="overlay">
+
+          <h1>PASEBAN</h1>
+
+          <h2>Siaga Bencana Tsunami</h2>
+
+          <p>
+            Kenali risiko, pahami jalur evakuasi,
+            dan lindungi diri serta keluarga.
+          </p>
+
+          <div class="buttons">
+
+            <a href="#" class="btn-primary">
+              Lihat Peta Evakuasi
+            </a>
+
+            <a href="#" class="btn-secondary">
+              Pelajari Mitigasi
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!--Fitur-->
+      <div class="fitur">
+        <div class="fitur-box">
+        <h4>🗺️ Peta Interaktif</h4>
+        <p>Menampilkan zona bahaya, shelter, dan jalur evakuasi.</p>
+        </div>
+
+        <div class="fitur-box">
+        <h4>📍 Lokasi Saya</h4>
+        <p>Menentukan rute evakuasi terdekat dari posisi pengguna.</p>
+        </div>
+
+        <div class="fitur-box">
+        <h4>⏱️ Estimasi Waktu</h4>
+        <p>Menghitung waktu tempuh menuju titik aman.</p>
+        </div>
+
+        <div class="fitur-box">
+        <h4>📚 Edukasi Tsunami</h4>
+        <p>Informasi dan mitigasi kebencanaan tsunami.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <footer>
+      © 2026 Paseban Siaga Bencana
+    </footer>
+
+  </main>
+
+</div>
+
+</body>
+</html>
